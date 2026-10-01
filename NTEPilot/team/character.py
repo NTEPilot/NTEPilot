@@ -176,4 +176,6 @@ CHINESE_TO_CHARA = {
     '伊洛伊': None,
     '残虹': None,
     '灵可': None,
+    '黑羽': None,
+    '明音凛': None,
 }
